@@ -154,7 +154,7 @@ import any theme's `.zip` directly.
 - Music, tile sizes and the HOME-menu patches some zips carry (`.ips`, `.szs`,
   `.nxtheme`) are not part of a CyberFoil theme and are listed, not carried.
 
-All 170 themes here convert, and CyberFoil's own loader lists every one.
+All 166 themes here convert, and CyberFoil's own loader lists every one.
 
 ## 📥 Installing a theme — three ways
 
